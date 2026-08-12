@@ -1,6 +1,6 @@
 # Git Workflow Refresher
 
-***test commit for GH action editing this specific readme line differently than on the branch to purposely produce a merge conflict....***
+How your work moves from the class repo to a graded submission, and back through review.
 
 ## The Big Picture
 
